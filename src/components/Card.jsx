@@ -4,7 +4,7 @@ const Card = ({movie, genres}) => {
     const movieGenres = movie.genre_ids?.map((id)=>genres?.find((genre)=>id === genre.id)?.name).filter(Boolean)
 
     return (
-        <div className="border border-solid border-blue-500 rounded-2xl w-50 flex flex-col m-2 overflow-hidden">
+        <div className="border border-solid border-gray-500 rounded-2xl w-50 flex flex-col m-2 overflow-hidden">
             <img src={getPosterUrl(movie.poster_path)} alt={movie.title} className="w-full aspect-2/3 object-cover"/>
             <div className="p-2 bg-black text-white">
                 <div className="h-12">

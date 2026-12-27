@@ -2,42 +2,42 @@ import {Search} from "lucide-react"
 
 const Header = () => {
     return  (
-        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between border border-solid border-blue-500">
-            <svg xmlns="http://w3.org" viewBox="0 0 420 100" width="420" height="100" className="h-16 border border-solid border-blue-500">
+        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between">
+            <svg xmlns="http://w3.org" viewBox="0 0 420 100" width="420" height="100" className="h-16">
                 <defs>
                     <linearGradient id="cineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" stop-color="#334155" />
-                    <stop offset="100%" stop-color="#0F172A" />
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="100%" stop-color="#FFFFFF" />
                     </linearGradient>
                     
                     <linearGradient id="matchGrad" x1="0%" y1="100%" x2="100%" y2="0%">
-                    <stop offset="0%" stop-color="#0284C7" />
-                    <stop offset="100%" stop-color="#38BDF8" />
+                    <stop offset="0%" stop-color="#FFFFFF" />
+                    <stop offset="100%" stop-color="#FFFFFF" />
                     </linearGradient>
                 </defs>
 
                 <a href=""><text x="65" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="-0.8">
-                    <tspan font-weight="700" fill="#0F172A">Cine</tspan><tspan font-weight="400" fill="#0284C7">Match</tspan>
+                    <tspan font-weight="700" fill="#FFFFFF">Cine</tspan><tspan font-weight="400" fill="#FFFFFF">Match</tspan>
                 </text></a>
             </svg>
-            <div className="grow flex justify-around border border-solid border-blue-500">
+            <div className="grow flex justify-around">
                 <a href="">Movies</a>
                 <a href="">Shows</a>
                 <a href="">Your Library</a>
             </div>
-            <form className="h-16 flex items-center gap-2 search-form border border-solid border-blue-500" method="get" role="search">
+            <form className="h-16 flex items-center gap-2 search-form" method="get" role="search">
                 <input 
                     type="search" 
                     name="q" 
                     placeholder="Search..." 
                     aria-label="Search through site content"
                     required
-                    className="h-8 p-2 border border-solid border-black-500 rounded-full"
+                    className="h-8 p-2 border border-solid border-gray-500 rounded-full"
                 />
-                <button type="submit" className="h-8 px-3 py-1 border border-solid border-black-500 rounded-full"><Search /></button>
+                <button type="submit" className="h-8 px-3 py-1 border border-solid border-gray-500 rounded-full"><Search /></button>
                 </form>
             <a href=""><img src="https://media.istockphoto.com/id/2171382633/vector/user-profile-icon-anonymous-person-symbol-blank-avatar-graphic-vector-illustration.jpg?s=612x612&w=0&k=20&c=ZwOF6NfOR0zhYC44xOX06ryIPAUhDvAajrPsaZ6v1-w=" alt="Profile Picture" 
-            className="h-16 w-auto border border-solid border-blue-500"/></a>
+            className="h-16 w-auto"/></a>
         </header>
     )
 }

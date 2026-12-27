@@ -23,9 +23,9 @@ const Hero = ({movies, genres}) => {
         .filter(Boolean)
 
     return (
-        <div className="flex flex-wrap-reverse justify-center items-center border border-solid border-blue-500 min-h-[65vh] w-full">
-            <div className="flex flex-col justify-center items-center border border-solid border-blue-500 min-h-[65vh] w-1/2">
-                <div className="flex justify-center items-center min-h-[32.5vh] w-full p-8 border border-solid border-blue-500">
+        <div className="flex flex-wrap-reverse justify-center items-center min-h-[65vh] w-full">
+            <div className="flex flex-col justify-center items-center min-h-[65vh] w-1/2">
+                <div className="flex justify-center items-center min-h-[32.5vh] w-full p-8 ">
                     {movie.logoUrl ? (
                         <img
                             src={movie.logoUrl}
@@ -38,7 +38,7 @@ const Hero = ({movies, genres}) => {
                         </h1>
                     )}
                 </div>
-                <div className="flex flex-col justify-around items-center gap-0.1 min-h-[32.5vh] w-full p-8 border border-solid border-blue-500">
+                <div className="flex flex-col justify-around items-center gap-0.1 min-h-[32.5vh] w-full p-8">
                     <div className="flex gap-4">
                         <p>★{movie.vote_average?.toFixed(1)}/10</p>
                         <p>{movie.release_date?.slice(0, 4) || "N/A"}</p>
@@ -49,14 +49,14 @@ const Hero = ({movies, genres}) => {
                             ? movieGenres.join(" • ")
                             : "Genre Unavailable"}
                     </div>
-                    <div><p>{movie.overview || "No description available."}</p></div>
+                    <div><p className="line-clamp-4">{movie.overview || "No description available."}</p></div>
                     <div className="flex gap-24">
-                        <button className="border border-solid border-blue-500 px-4 py-2 rounded-full">Add to Library</button>
-                        <button className="border border-solid border-blue-500 px-4 py-2 rounded-full">More Info</button>
+                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full">Add to Library</button>
+                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full">More Info</button>
                     </div>
                 </div>
             </div>
-            <img src={getBackdropUrl(movie.backdrop_path)} alt={movie.title} className="border border-solid border-blue-500 min-h-[65vh] w-1/2 object-cover"></img>
+            <img src={getBackdropUrl(movie.backdrop_path)} alt={movie.title} className=" min-h-[65vh] w-1/2 object-cover"></img>
         </div>
     )
 }
