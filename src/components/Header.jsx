@@ -37,7 +37,7 @@ const Header = () => {
                 <button type="submit" className="h-8 px-3 py-1 border-1 border-solid border-black-500 rounded-full"><Search /></button>
                 </form>
             <a href=""><img src="https://media.istockphoto.com/id/2171382633/vector/user-profile-icon-anonymous-person-symbol-blank-avatar-graphic-vector-illustration.jpg?s=612x612&w=0&k=20&c=ZwOF6NfOR0zhYC44xOX06ryIPAUhDvAajrPsaZ6v1-w=" alt="Profile Picture" 
-            className="h-16 w-auto   border-1 border-solid border-blue-500"/></a>
+            className="h-16 w-auto border-1 border-solid border-blue-500"/></a>
         </header>
     )
 }
