@@ -5,19 +5,19 @@ const Header = () => {
         <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between border-1 border-solid border-blue-500">
             <svg xmlns="http://w3.org" viewBox="0 0 420 100" width="420" height="100" className="h-16 border-1 border-solid border-blue-500">
                 <defs>
-                    <linearGradient id="slateGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                    <linearGradient id="cineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
                     <stop offset="0%" stop-color="#334155" />
                     <stop offset="100%" stop-color="#0F172A" />
                     </linearGradient>
                     
-                    <linearGradient id="signalGrad" x1="0%" y1="100%" x2="100%" y2="0%">
+                    <linearGradient id="matchGrad" x1="0%" y1="100%" x2="100%" y2="0%">
                     <stop offset="0%" stop-color="#0284C7" />
                     <stop offset="100%" stop-color="#38BDF8" />
                     </linearGradient>
                 </defs>
 
                 <a href=""><text x="65" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="-0.8">
-                    <tspan font-weight="700" fill="#0F172A">Slate</tspan><tspan font-weight="400" fill="#0284C7">Signal</tspan>
+                    <tspan font-weight="700" fill="#0F172A">Cine</tspan><tspan font-weight="400" fill="#0284C7">Match</tspan>
                 </text></a>
             </svg>
             <div className="flex-grow-1 flex justify-around border-1 border-solid border-blue-500">
