@@ -51,8 +51,8 @@ const Hero = ({movies, genres}) => {
                     </div>
                     <div><p className="line-clamp-4">{movie.overview || "No description available."}</p></div>
                     <div className="flex gap-24">
-                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full">Add to Library</button>
-                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full">More Info</button>
+                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full bg-[#FF0000]">Add to Library</button>
+                        <button className="border border-solid border-gray-500 px-4 py-2 rounded-full bg-gray-500">More Info</button>
                     </div>
                 </div>
             </div>

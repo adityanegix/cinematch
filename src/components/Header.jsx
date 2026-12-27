@@ -1,4 +1,5 @@
 import {Search} from "lucide-react"
+import {UserRound} from "lucide-react"
 
 const Header = () => {
     return  (
@@ -17,7 +18,7 @@ const Header = () => {
                 </defs>
 
                 <a href=""><text x="65" y="65" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="34" letter-spacing="-0.8">
-                    <tspan font-weight="700" fill="#FFFFFF">Cine</tspan><tspan font-weight="400" fill="#FFFFFF">Match</tspan>
+                    <tspan font-weight="700" fill="#FF0000">Cine</tspan><tspan font-weight="400" fill="#FFFFFF">Match</tspan>
                 </text></a>
             </svg>
             <div className="grow flex justify-around">
@@ -25,7 +26,7 @@ const Header = () => {
                 <a href="">Shows</a>
                 <a href="">Your Library</a>
             </div>
-            <form className="h-16 flex items-center gap-2 search-form" method="get" role="search">
+            <form className="mr-8 h-16 flex items-center gap-2 search-form" method="get" role="search">
                 <input 
                     type="search" 
                     name="q" 
@@ -34,10 +35,9 @@ const Header = () => {
                     required
                     className="h-8 p-2 border border-solid border-gray-500 rounded-full"
                 />
-                <button type="submit" className="h-8 px-3 py-1 border border-solid border-gray-500 rounded-full"><Search /></button>
+                <button type="submit" className="bg-[#FF0000] h-8 px-3 py-1 border border-solid border-gray-500 rounded-full"><Search /></button>
                 </form>
-            <a href=""><img src="https://media.istockphoto.com/id/2171382633/vector/user-profile-icon-anonymous-person-symbol-blank-avatar-graphic-vector-illustration.jpg?s=612x612&w=0&k=20&c=ZwOF6NfOR0zhYC44xOX06ryIPAUhDvAajrPsaZ6v1-w=" alt="Profile Picture" 
-            className="h-16 w-auto"/></a>
+            <a href=""><UserRound/></a>
         </header>
     )
 }
