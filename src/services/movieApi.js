@@ -28,12 +28,25 @@ export function getMovieGenres() {
 
 export function getMovieDetails(movieId) {
     return fetchFromTMDB(
-        `/movie/${movieId}?append_to_response=release_dates`
+        `/movie/${movieId}?append_to_response=release_dates,images&include_image_language=en,null`
     );
 }
 
+export function getMovieLogoUrl(movieDetails) {
+    const logos = movieDetails.images?.logos || [];
+
+    const logo =
+        logos.find((item) => item.iso_639_1 === "en") ||
+        logos.find((item) => item.iso_639_1 === null) ||
+        logos[0];
+
+    if (!logo) return null;
+
+    return `https://image.tmdb.org/t/p/w500${logo.file_path}`;
+}
+
 export function getIndianCertification(movieDetails) {
-    const indianRelease = movieDetails.release_dates.results.find(
+    const indianRelease = movieDetails.release_dates?.results.find(
         (country) => country.iso_3166_1 === "IN"
     );
 
@@ -43,7 +56,7 @@ export function getIndianCertification(movieDetails) {
         (release) => release.certification
     );
 
-    return certification ? certification.certification : null;
+    return certification?.certification || null;
 }
 
 export function getPosterUrl(path) {
