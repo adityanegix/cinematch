@@ -3,7 +3,7 @@ import {UserRound} from "lucide-react"
 
 const Header = () => {
     return  (
-        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between sticky top-0 z-1">
+        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between relative z-1">
             <a href=""><div className="flex font-metal text-3xl mx-8"><h1 className="text-[#FF0000]">Cine</h1><h1>Match</h1></div></a>
             <div className="grow flex justify-around font-grotesk font-medium">
                 <a href="">Movies</a>
