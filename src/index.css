@@ -1,7 +1,18 @@
+@import url('https://fonts.googleapis.com/css2?family=Metal+Mania&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
 @import "tailwindcss";
+
 
 @layer base {
   body {
     @apply bg-black text-white;
   }
+}
+
+@theme {
+  --font-metal: "Metal Mania", "Inter", system-ui;
+  --font-grotesk: "Space Grotesk", "Inter", system-ui;
+  --font-inter: "Inter", system-ui
 }

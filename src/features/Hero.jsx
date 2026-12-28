@@ -40,16 +40,16 @@ const Hero = ({movies, genres}) => {
                 </div>
                 <div className="flex flex-col justify-around items-center gap-0.1 min-h-[32.5vh] w-full p-8">
                     <div className="flex gap-4">
-                        <p>★{movie.vote_average?.toFixed(1)}/10</p>
-                        <p>{movie.release_date?.slice(0, 4) || "N/A"}</p>
-                        <p>{movie.certification || "N/A"}</p>
+                        <p className="font-inter">★{movie.vote_average?.toFixed(1)}/10</p>
+                        <p className="font-inter">{movie.release_date?.slice(0, 4) || "N/A"}</p>
+                        <p className="font-inter">{movie.certification || "N/A"}</p>
                     </div>
-                    <div className="flex gap-4 flex-wrap justify-center">
+                    <div className="flex gap-4 flex-wrap justify-center font-inter">
                         {movieGenres?.length > 0
                             ? movieGenres.join(" • ")
                             : "Genre Unavailable"}
                     </div>
-                    <div><p className="line-clamp-4">{movie.overview || "No description available."}</p></div>
+                    <div><p className="line-clamp-4 font-grotesk text-md">{movie.overview || "No description available."}</p></div>
                     <div className="flex gap-24">
                         <button className="border border-solid border-gray-500 px-4 py-2 rounded-full bg-[#FF0000]">Add to Watchlist</button>
                         <button className="border border-solid border-gray-500 px-4 py-2 rounded-full bg-gray-500">More Info</button>
