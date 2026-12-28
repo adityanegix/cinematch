@@ -3,7 +3,7 @@ import {UserRound} from "lucide-react"
 
 const Header = () => {
     return  (
-        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between">
+        <header className="flex items-center gap-4 px-8 py-4 h-16 justify-between sticky top-0 z-1">
             <svg xmlns="http://w3.org" viewBox="0 0 420 100" width="420" height="100" className="h-16">
                 <defs>
                     <linearGradient id="cineGrad" x1="0%" y1="0%" x2="100%" y2="100%">
@@ -24,7 +24,7 @@ const Header = () => {
             <div className="grow flex justify-around">
                 <a href="">Movies</a>
                 <a href="">Shows</a>
-                <a href="">Your Library</a>
+                <a href="">Your Watchlist</a>
             </div>
             <form className="mr-8 h-16 flex items-center gap-2 search-form" method="get" role="search">
                 <input 
